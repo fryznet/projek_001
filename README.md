@@ -1,4 +1,4 @@
 # projek_001
 M. Freyza Raafi Pratama
-Freyza
+(Freyza)
 XII Merdeka 2
